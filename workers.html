@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Workers | Local Service Finder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <nav class="container flex justify-between items-center" style="padding-top: 20px; padding-bottom: 20px;">
+            <a href="index.html" class="logo flex items-center gap-1" style="font-size: 1.5rem; font-weight: 800; color: var(--primary);">
+                <i data-lucide="wrench" style="color: var(--secondary);"></i>
+                <span>SERVICE<span style="color: var(--secondary);">FINDER</span></span>
+            </a>
+            <ul class="nav-links flex gap-3 items-center">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="workers.html" class="font-bold">Find Workers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="workers.html" class="btn btn-secondary">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" style="padding: 60px 0;">
+        <div class="flex justify-between items-center" style="margin-bottom: 40px;">
+            <h1 style="font-size: 2.5rem;">Available Professionals</h1>
+            <div class="flex items-center gap-2">
+                <span style="color: var(--text-muted);">Sort by:</span>
+                <select style="padding: 8px 16px; border-radius: var(--radius); border: 1px solid var(--border);">
+                    <option>Highest Rating</option>
+                    <option>Experience</option>
+                    <option>Price: Low to High</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="grid" style="grid-template-columns: 280px 1fr; gap: 40px;">
+            <!-- Filters Sidebar -->
+            <aside class="filters">
+                <div class="card" style="position: sticky; top: 20px;">
+                    <h3 style="margin-bottom: 24px; font-size: 1.2rem;">Filter Workers</h3>
+                    
+                    <div style="margin-bottom: 24px;">
+                        <h4 style="font-size: 0.9rem; margin-bottom: 12px; color: var(--text-muted); text-transform: uppercase;">Service Type</h4>
+                        <div class="flex" style="flex-direction: column; gap: 8px;">
+                            <label class="flex items-center gap-1"><input type="checkbox" checked> All Services</label>
+                            <label class="flex items-center gap-1"><input type="checkbox"> Plumbing</label>
+                            <label class="flex items-center gap-1"><input type="checkbox"> Electrical</label>
+                            <label class="flex items-center gap-1"><input type="checkbox"> Carpentry</label>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 24px;">
+                        <h4 style="font-size: 0.9rem; margin-bottom: 12px; color: var(--text-muted); text-transform: uppercase;">Location</h4>
+                        <input type="text" placeholder="Enter City" style="width: 100%; font-size: 0.9rem;">
+                    </div>
+
+                    <div style="margin-bottom: 24px;">
+                        <h4 style="font-size: 0.9rem; margin-bottom: 12px; color: var(--text-muted); text-transform: uppercase;">Ratings</h4>
+                        <div class="flex" style="flex-direction: column; gap: 8px;">
+                            <label class="flex items-center gap-1"><input type="radio" name="rating"> 4.5 & Up</label>
+                            <label class="flex items-center gap-1"><input type="radio" name="rating"> 4.0 & Up</label>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary" style="width: 100%;">Apply Filters</button>
+                </div>
+            </aside>
+
+            <!-- Workers List -->
+            <div class="workers-grid grid grid-3 gap-3" style="grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));">
+                <!-- Worker 1 -->
+                <div class="card" style="padding: 0; overflow: hidden;">
+                    <img src="assets/img/worker1.png" alt="John Doe" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <span style="background: #E0F2FE; color: #0369A1; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 600;">Plumber</span>
+                        <h3 style="margin: 10px 0 5px;">John Doe</h3>
+                        <div class="flex items-center gap-1" style="color: var(--secondary); margin-bottom: 12px;">
+                            <i data-lucide="star" style="width: 14px; fill: var(--secondary);"></i>
+                            <span class="font-bold" style="color: var(--text-main); font-size: 0.9rem;">4.9 (120 reviews)</span>
+                        </div>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 20px; height: 40px; overflow: hidden;">10+ years experience in plumbing. Available for emergencies.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold" style="color: var(--primary);">$45/hr</span>
+                            <a href="profile.html?id=1" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.8rem;">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worker 2 -->
+                <div class="card" style="padding: 0; overflow: hidden;">
+                    <img src="assets/img/worker2.png" alt="Jane Smith" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <span style="background: #FEF3C7; color: #92400E; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 600;">Electrician</span>
+                        <h3 style="margin: 10px 0 5px;">Jane Smith</h3>
+                        <div class="flex items-center gap-1" style="color: var(--secondary); margin-bottom: 12px;">
+                            <i data-lucide="star" style="width: 14px; fill: var(--secondary);"></i>
+                            <span class="font-bold" style="color: var(--text-main); font-size: 0.9rem;">4.8 (85 reviews)</span>
+                        </div>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 20px; height: 40px; overflow: hidden;">Certified electrician. Specialists in home installations.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold" style="color: var(--primary);">$50/hr</span>
+                            <a href="profile.html?id=2" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.8rem;">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worker 3 (Placeholder with initials check) -->
+                <div class="card" style="padding: 0; overflow: hidden;">
+                    <div style="width: 100%; height: 200px; background: #EEE; display: flex; align-items: center; justify-content: center; font-size: 3rem; color: #CCC; font-weight: 800;">MK</div>
+                    <div style="padding: 20px;">
+                        <span style="background: #DCFCE7; color: #166534; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 600;">Carpenter</span>
+                        <h3 style="margin: 10px 0 5px;">Mike Kean</h3>
+                        <div class="flex items-center gap-1" style="color: var(--secondary); margin-bottom: 12px;">
+                            <i data-lucide="star" style="width: 14px; fill: var(--secondary);"></i>
+                            <span class="font-bold" style="color: var(--text-main); font-size: 0.9rem;">4.7 (56 reviews)</span>
+                        </div>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 20px; height: 40px; overflow: hidden;">Furniture assembly and custom carpentry expert.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold" style="color: var(--primary);">$40/hr</span>
+                            <a href="profile.html?id=3" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.8rem;">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer style="background-color: var(--primary); color: white; padding: 40px 0;">
+        <div class="container text-center opacity-70">
+            &copy; 2026 Local Service Finder. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

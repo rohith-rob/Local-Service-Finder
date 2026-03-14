@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Local Service Finder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <nav class="container flex justify-between items-center" style="padding-top: 20px; padding-bottom: 20px;">
+            <a href="index.html" class="logo flex items-center gap-1" style="font-size: 1.5rem; font-weight: 800; color: var(--primary);">
+                <i data-lucide="wrench" style="color: var(--secondary);"></i>
+                <span>SERVICE<span style="color: var(--secondary);">FINDER</span></span>
+            </a>
+            <ul class="nav-links flex gap-3 items-center">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="workers.html">Find Workers</a></li>
+                <li><a href="contact.html" class="font-bold">Contact</a></li>
+                <li><a href="workers.html" class="btn btn-secondary">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" style="padding: 80px 0;">
+        <div class="grid" style="grid-template-columns: 400px 1fr; gap: 80px; align-items: start;">
+            <!-- Contact Info -->
+            <div>
+                <h1 style="font-size: 3rem; margin-bottom: 24px;">Get In Touch</h1>
+                <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 40px;">Have questions or need assistance? Our support team is here to help you find the right professional for your needs.</p>
+                
+                <div class="flex" style="flex-direction: column; gap: 32px;">
+                    <div class="flex gap-2 items-center">
+                        <div style="background: var(--primary); width: 48px; height: 48px; border-radius: var(--radius); display: flex; align-items: center; justify-content: center; color: white;">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold">Call Us</div>
+                            <div style="color: var(--text-muted);">+1 (555) 123-4567</div>
+                        </div>
+                    </div>
+                    <div class="flex gap-2 items-center">
+                        <div style="background: var(--primary); width: 48px; height: 48px; border-radius: var(--radius); display: flex; align-items: center; justify-content: center; color: white;">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold">Email Us</div>
+                            <div style="color: var(--text-muted);">support@servicefinder.com</div>
+                        </div>
+                    </div>
+                    <div class="flex gap-2 items-center">
+                        <div style="background: var(--primary); width: 48px; height: 48px; border-radius: var(--radius); display: flex; align-items: center; justify-content: center; color: white;">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold">Our Office</div>
+                            <div style="color: var(--text-muted);">123 Repair St, Fixville, CA 94103</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="card" style="padding: 48px;">
+                <form action="#" id="contactForm">
+                    <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px;">
+                        <div class="input-group">
+                            <label class="font-bold">Full Name</label>
+                            <input type="text" placeholder="John Doe" required>
+                        </div>
+                        <div class="input-group">
+                            <label class="font-bold">Email Address</label>
+                            <input type="email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label class="font-bold">Service Category</label>
+                        <select required>
+                            <option value="">Select a service</option>
+                            <option value="plumbing">Plumbing</option>
+                            <option value="electrical">Electrical</option>
+                            <option value="carpentry">Carpentry</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label class="font-bold">How can we help?</label>
+                        <textarea rows="6" placeholder="Describe your issue or question..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 18px; font-size: 1.1rem;">Send Message</button>
+                    <div id="formSuccess" style="margin-top: 20px; color: #4CAF50; font-weight: 600; display: none; text-align: center;">
+                        <i data-lucide="check-circle" style="vertical-align: middle;"></i> Message sent successfully!
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer style="background-color: var(--primary); color: white; padding: 40px 0;">
+        <div class="container text-center opacity-70">
+            &copy; 2026 Local Service Finder. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+        
+        // Simple Form Submission Logic
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.querySelector('button').innerText = 'Sending...';
+            setTimeout(() => {
+                this.reset();
+                this.querySelector('button').innerText = 'Send Message';
+                document.getElementById('formSuccess').style.display = 'block';
+                setTimeout(() => {
+                    document.getElementById('formSuccess').style.display = 'none';
+                }, 5000);
+            }, 1000);
+        });
+    </script>
+</body>
+</html>

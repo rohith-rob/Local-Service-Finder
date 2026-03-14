@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Local Service Finder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <nav class="container flex justify-between items-center" style="padding-top: 20px; padding-bottom: 20px;">
+            <a href="index.html" class="logo flex items-center gap-1" style="font-size: 1.5rem; font-weight: 800; color: var(--primary);">
+                <i data-lucide="wrench" style="color: var(--secondary);"></i>
+                <span>SERVICE<span style="color: var(--secondary);">FINDER</span></span>
+            </a>
+            <ul class="nav-links flex gap-3 items-center">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html" class="font-bold">Services</a></li>
+                <li><a href="workers.html">Find Workers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="workers.html" class="btn btn-secondary">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" style="padding: 80px 0;">
+        <div class="section-header text-center" style="margin-bottom: 80px;">
+            <h1 style="font-size: 3rem; margin-bottom: 16px;">What Can We Help You With?</h1>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Explore our comprehensive range of home repair and maintenance services, all performed by certified professionals.</p>
+        </div>
+
+        <div class="grid grid-3 gap-3">
+            <!-- Plumbing -->
+            <div class="card text-center" style="padding: 40px;">
+                <div style="background: #EBF5FF; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px;">
+                    <i data-lucide="droplet" style="width: 40px; height: 40px; color: #007AFF;"></i>
+                </div>
+                <h3>Plumbing</h3>
+                <p style="color: var(--text-muted); margin: 16px 0 24px;">Complete plumbing solutions including leak repairs, pipe installations, and drain cleaning.</p>
+                <a href="workers.html?service=plumbing" class="btn btn-primary" style="width: 100%;">Find a Plumber</a>
+            </div>
+
+            <!-- Electrical -->
+            <div class="card text-center" style="padding: 40px;">
+                <div style="background: #FFF7ED; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px;">
+                    <i data-lucide="zap" style="width: 40px; height: 40px; color: #F97316;"></i>
+                </div>
+                <h3>Electrical</h3>
+                <p style="color: var(--text-muted); margin: 16px 0 24px;">Safe and efficient electrical services for installations, repairs, and smart home setups.</p>
+                <a href="workers.html?service=electrical" class="btn btn-primary" style="width: 100%;">Find an Electrician</a>
+            </div>
+
+            <!-- Carpentry -->
+            <div class="card text-center" style="padding: 40px;">
+                <div style="background: #FEF2F2; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px;">
+                    <i data-lucide="hammer" style="width: 40px; height: 40px; color: #EF4444;"></i>
+                </div>
+                <h3>Carpentry</h3>
+                <p style="color: var(--text-muted); margin: 16px 0 24px;">Expert woodwork including furniture assembly, custom cabinetry, and deck repairs.</p>
+                <a href="workers.html?service=carpentry" class="btn btn-primary" style="width: 100%;">Find a Carpenter</a>
+            </div>
+
+            <!-- AC Repair -->
+            <div class="card text-center" style="padding: 40px;">
+                <div style="background: #F0FDF4; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px;">
+                    <i data-lucide="wind" style="width: 40px; height: 40px; color: #22C55E;"></i>
+                </div>
+                <h3>AC Repair</h3>
+                <p style="color: var(--text-muted); margin: 16px 0 24px;">Regular maintenance and emergency fixes for all types of air conditioning units.</p>
+                <a href="workers.html?service=acrepair" class="btn btn-primary" style="width: 100%;">Find a Technician</a>
+            </div>
+
+            <!-- Cleaning -->
+            <div class="card text-center" style="padding: 40px;">
+                <div style="background: #F5F3FF; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px;">
+                    <i data-lucide="sparkles" style="width: 40px; height: 40px; color: #8B5CF6;"></i>
+                </div>
+                <h3>House Cleaning</h3>
+                <p style="color: var(--text-muted); margin: 16px 0 24px;">Professional deep cleaning services for homes and offices by trusted cleaners.</p>
+                <a href="workers.html?service=cleaning" class="btn btn-primary" style="width: 100%;">Find a Cleaner</a>
+            </div>
+
+            <!-- Painting -->
+            <div class="card text-center" style="padding: 40px;">
+                <div style="background: #FDF2F8; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px;">
+                    <i data-lucide="palette" style="width: 40px; height: 40px; color: #EC4899;"></i>
+                </div>
+                <h3>Painting</h3>
+                <p style="color: var(--text-muted); margin: 16px 0 24px;">Interior and exterior painting services to give your home a fresh, vibrant new look.</p>
+                <a href="workers.html?service=painting" class="btn btn-primary" style="width: 100%;">Find a Painter</a>
+            </div>
+        </div>
+    </main>
+
+    <footer style="background-color: var(--primary); color: white; padding: 40px 0;">
+        <div class="container text-center opacity-70">
+            &copy; 2026 Local Service Finder. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

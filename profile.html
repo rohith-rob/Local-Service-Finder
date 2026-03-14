@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worker Profile | Local Service Finder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <nav class="container flex justify-between items-center" style="padding-top: 20px; padding-bottom: 20px;">
+            <a href="index.html" class="logo flex items-center gap-1" style="font-size: 1.5rem; font-weight: 800; color: var(--primary);">
+                <i data-lucide="wrench" style="color: var(--secondary);"></i>
+                <span>SERVICE<span style="color: var(--secondary);">FINDER</span></span>
+            </a>
+            <ul class="nav-links flex gap-3 items-center">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="workers.html">Find Workers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="workers.html" class="btn btn-secondary">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" style="padding: 60px 0;">
+        <div class="grid" style="grid-template-columns: 1fr 380px; gap: 40px; align-items: start;">
+            <!-- Profile Info -->
+            <div class="profile-details">
+                <div class="card" style="padding: 40px;">
+                    <div class="flex items-center gap-3" style="margin-bottom: 30px;">
+                        <img src="assets/img/worker1.png" alt="Worker" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover;">
+                        <div>
+                            <span style="background: #E0F2FE; color: #0369A1; padding: 4px 12px; border-radius: 20px; font-size: 0.9rem; font-weight: 600;">Certified Plumber</span>
+                            <h1 style="font-size: 2.5rem; margin-top: 8px;">John Doe</h1>
+                            <div class="flex items-center gap-1" style="color: var(--secondary); margin-top: 5px;">
+                                <i data-lucide="star" style="width: 18px; fill: var(--secondary);"></i>
+                                <span class="font-bold" style="color: var(--text-main);">4.9 (120 Reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 30px;">
+                        <h3 style="margin-bottom: 12px;">About Me</h3>
+                        <p style="color: var(--text-muted);">
+                            Hello! I'm John Doe, a certified plumber with over 10 years of experience in providing high-quality plumbing solutions for residential and commercial properties. I specialize in leak detection, pipe installations, and emergency repairs. My goal is to ensure your home running smoothly with minimal downtime.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-3 gap-2" style="margin-bottom: 30px;">
+                        <div style="background: var(--background); padding: 16px; border-radius: var(--radius); text-align: center;">
+                            <div style="color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase;">Experience</div>
+                            <div class="font-bold">10+ Years</div>
+                        </div>
+                        <div style="background: var(--background); padding: 16px; border-radius: var(--radius); text-align: center;">
+                            <div style="color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase;">Jobs Done</div>
+                            <div class="font-bold">850+</div>
+                        </div>
+                        <div style="background: var(--background); padding: 16px; border-radius: var(--radius); text-align: center;">
+                            <div style="color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase;">Location</div>
+                            <div class="font-bold">San Francisco</div>
+                        </div>
+                    </div>
+
+                    <div class="reviews-section">
+                        <h3 style="margin-bottom: 24px;">Recent Reviews</h3>
+                        <div class="flex" style="flex-direction: column; gap: 20px;">
+                            <div style="border-bottom: 1px solid var(--border); padding-bottom: 15px;">
+                                <div class="flex justify-between items-center" style="margin-bottom: 8px;">
+                                    <div class="font-bold">Sarah Jenkins</div>
+                                    <div style="color: var(--secondary); font-size: 0.8rem;">
+                                        <i data-lucide="star" style="width: 12px; fill: var(--secondary);"></i>
+                                        <i data-lucide="star" style="width: 12px; fill: var(--secondary);"></i>
+                                        <i data-lucide="star" style="width: 12px; fill: var(--secondary);"></i>
+                                        <i data-lucide="star" style="width: 12px; fill: var(--secondary);"></i>
+                                        <i data-lucide="star" style="width: 12px; fill: var(--secondary);"></i>
+                                    </div>
+                                </div>
+                                <p style="color: var(--text-muted); font-size: 0.9rem;">John was fantastic! He arrived on time and fixed my leaking pipe in no time. Very professional.</p>
+                            </div>
+                            <!-- More reviews... -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Booking/Contact Sidebar -->
+            <aside class="booking-sidebar">
+                <div class="card" style="position: sticky; top: 20px;">
+                    <div style="margin-bottom: 24px;">
+                        <span style="font-size: 2rem; font-weight: 700;">$45</span>
+                        <span style="color: var(--text-muted);">/ Hour</span>
+                    </div>
+                    
+                    <button class="btn btn-secondary" style="width: 100%; margin-bottom: 12px; font-size: 1.1rem; padding: 16px;">
+                        <i data-lucide="phone"></i> Call Now
+                    </button>
+                    <button class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 16px;">
+                        <i data-lucide="message-square"></i> Send Message
+                    </button>
+
+                    <p style="text-align: center; margin-top: 20px; font-size: 0.85rem; color: var(--text-muted);">
+                        Typical response time: <span class="font-bold" style="color: #4CAF50;">30 mins</span>
+                    </p>
+
+                    <div style="margin-top: 30px; border-top: 1px solid var(--border); padding-top: 24px;">
+                        <h4 style="margin-bottom: 16px;">Service Details</h4>
+                        <ul class="flex flex-direction-column gap-1" style="flex-direction: column;">
+                            <li class="flex items-center gap-1" style="font-size: 0.9rem;"><i data-lucide="check" style="width: 16px; color: #4CAF50;"></i> Verified Background</li>
+                            <li class="flex items-center gap-1" style="font-size: 0.9rem;"><i data-lucide="check" style="width: 16px; color: #4CAF50;"></i> Licensed & Insured</li>
+                            <li class="flex items-center gap-1" style="font-size: 0.9rem;"><i data-lucide="check" style="width: 16px; color: #4CAF50;"></i> Tools Provided</li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer style="background-color: var(--primary); color: white; padding: 40px 0;">
+        <div class="container text-center opacity-70">
+            &copy; 2026 Local Service Finder. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Service Finder | Reliable Home Repairs</title>
+    <meta name="description" content="Find expert plumbers, electricians, and carpenters near you. Fast, reliable, and professional home repair services.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <nav class="container flex justify-between items-center" style="padding-top: 20px; padding-bottom: 20px;">
+            <a href="index.html" class="logo flex items-center gap-1" style="font-size: 1.5rem; font-weight: 800; color: var(--primary);">
+                <i data-lucide="wrench" style="color: var(--secondary);"></i>
+                <span>SERVICE<span style="color: var(--secondary);">FINDER</span></span>
+            </a>
+            <ul class="nav-links flex gap-3 items-center">
+                <li><a href="index.html" class="font-bold">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="workers.html">Find Workers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="workers.html" class="btn btn-secondary">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" style="position: relative; padding: 100px 0; background-color: var(--primary); color: white; overflow: hidden;">
+            <div class="container grid" style="grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;">
+                <div class="hero-content">
+                    <h1 style="color: white; font-size: 3.5rem; margin-bottom: 24px;">Expert Home Repairs, <span style="color: var(--secondary);">Just a Click Away.</span></h1>
+                    <p style="font-size: 1.2rem; margin-bottom: 40px; opacity: 0.9;">Connect with certified plumbers, electricians, and carpenters in your neighborhood within minutes.</p>
+                    
+                    <div class="search-box card" style="display: flex; gap: 10px; padding: 10px; color: var(--text-main);">
+                        <div class="flex items-center gap-1" style="flex: 1; border-right: 1px solid var(--border); padding-right: 10px;">
+                            <i data-lucide="search" style="color: var(--text-muted); width: 20px;"></i>
+                            <input type="text" placeholder="What service do you need?" style="border: none; width: 100%;">
+                        </div>
+                        <div class="flex items-center gap-1" style="flex: 0.8; padding-left: 10px;">
+                            <i data-lucide="map-pin" style="color: var(--text-muted); width: 20px;"></i>
+                            <input type="text" placeholder="Your City" style="border: none; width: 100%;">
+                        </div>
+                        <button class="btn btn-primary">Find Help</button>
+                    </div>
+                </div>
+                <div class="hero-image" style="position: relative;">
+                    <img src="assets/img/hero.png" alt="Service Professional" style="width: 100%; border-radius: var(--radius); box-shadow: 0 20px 40px rgba(0,0,0,0.3);">
+                    <div class="floating-stat card" style="position: absolute; bottom: 30px; left: -20px; padding: 15px 24px; display: flex; align-items: center; gap: 12px; color: var(--text-main);">
+                        <div style="background: #E8F5E9; padding: 10px; border-radius: 50%;">
+                            <i data-lucide="check-circle" style="color: #4CAF50;"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold" style="font-size: 1.2rem;">500+</div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted);">Verified Pros</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" style="padding: 100px 0;">
+            <div class="container">
+                <div class="section-header text-center" style="margin-bottom: 60px;">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 16px;">Our Core Services</h2>
+                    <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Choose from our wide range of professional repair and maintenance services for your home.</p>
+                </div>
+                <div class="grid grid-3 gap-3">
+                    <div class="card text-center">
+                        <i data-lucide="droplet" style="width: 48px; height: 48px; color: var(--secondary); margin-bottom: 16px;"></i>
+                        <h3>Plumbing</h3>
+                        <p style="color: var(--text-muted); margin: 12px 0 20px;">Fixing leaks, installing pipes, and regular maintenance.</p>
+                        <a href="workers.html?cat=plumbing" class="font-bold" style="color: var(--primary);">Explore →</a>
+                    </div>
+                    <div class="card text-center">
+                        <i data-lucide="zap" style="width: 48px; height: 48px; color: var(--secondary); margin-bottom: 16px;"></i>
+                        <h3>Electrical</h3>
+                        <p style="color: var(--text-muted); margin: 12px 0 20px;">Wiring, installations, and emergency repairs.</p>
+                        <a href="workers.html?cat=electrical" class="font-bold" style="color: var(--primary);">Explore →</a>
+                    </div>
+                    <div class="card text-center">
+                        <i data-lucide="hammer" style="width: 48px; height: 48px; color: var(--secondary); margin-bottom: 16px;"></i>
+                        <h3>Carpentry</h3>
+                        <p style="color: var(--text-muted); margin: 12px 0 20px;">Furniture repair, custom woodwork, and more.</p>
+                        <a href="workers.html?cat=carpentry" class="font-bold" style="color: var(--primary);">Explore →</a>
+                    </div>
+                </div>
+                <div class="text-center" style="margin-top: 40px;">
+                    <a href="services.html" class="btn btn-primary">View All Services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Workers -->
+        <section class="featured-workers" style="padding: 100px 0; background-color: white;">
+            <div class="container">
+                <div class="section-header flex justify-between items-end" style="margin-bottom: 60px;">
+                    <div>
+                        <h2 style="font-size: 2.5rem; margin-bottom: 16px;">Top-Rated Workers</h2>
+                        <p style="color: var(--text-muted);">Trusted professionals with the best track records.</p>
+                    </div>
+                    <a href="workers.html" class="btn btn-secondary">View All Workers</a>
+                </div>
+                <div class="grid grid-3 gap-3">
+                    <!-- Worker Card 1 -->
+                    <div class="card" style="padding: 0; overflow: hidden;">
+                        <img src="assets/img/worker1.png" alt="John Doe" style="width: 100%; height: 250px; object-fit: cover;">
+                        <div style="padding: 24px;">
+                            <div class="flex justify-between items-center" style="margin-bottom: 10px;">
+                                <span style="background: #E0F2FE; color: #0369A1; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600;">Plumber</span>
+                                <div class="flex items-center gap-1" style="color: var(--secondary);">
+                                    <i data-lucide="star" style="width: 16px; fill: var(--secondary);"></i>
+                                    <span class="font-bold" style="color: var(--text-main);">4.9</span>
+                                </div>
+                            </div>
+                            <h3 style="margin-bottom: 8px;">John Doe</h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">10+ years experience in heavy-duty plumbing and fixing leaks.</p>
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold" style="color: var(--primary);">$45/hr</span>
+                                <a href="profile.html?id=1" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem;">View Profile</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Worker Card 2 -->
+                    <div class="card" style="padding: 0; overflow: hidden;">
+                        <img src="assets/img/worker2.png" alt="Jane Smith" style="width: 100%; height: 250px; object-fit: cover;">
+                        <div style="padding: 24px;">
+                            <div class="flex justify-between items-center" style="margin-bottom: 10px;">
+                                <span style="background: #FEF3C7; color: #92400E; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600;">Electrician</span>
+                                <div class="flex items-center gap-1" style="color: var(--secondary);">
+                                    <i data-lucide="star" style="width: 16px; fill: var(--secondary);"></i>
+                                    <span class="font-bold" style="color: var(--text-main);">4.8</span>
+                                </div>
+                            </div>
+                            <h3 style="margin-bottom: 8px;">Jane Smith</h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">Certified electrician specializing in modern smart home wiring.</p>
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold" style="color: var(--primary);">$50/hr</span>
+                                <a href="profile.html?id=2" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem;">View Profile</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta" style="padding: 80px 0; background-color: var(--secondary);">
+            <div class="container text-center">
+                <h2 style="font-size: 2.5rem; margin-bottom: 24px;">Need a Quick Fix?</h2>
+                <p style="font-size: 1.2rem; margin-bottom: 40px; color: var(--primary);">Join thousands of happy homeowners and get your repairs done today.</p>
+                <div class="flex gap-2 justify-center">
+                    <a href="workers.html" class="btn btn-primary" style="padding: 16px 40px;">Find a Worker</a>
+                    <a href="contact.html" class="btn" style="border: 2px solid var(--primary); padding: 14px 38px;">Contact Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="background-color: var(--primary); color: white; padding: 80px 0 40px;">
+        <div class="container grid grid-3 gap-3">
+            <div>
+                <a href="index.html" class="logo flex items-center gap-1" style="font-size: 1.5rem; font-weight: 800; color: white; margin-bottom: 20px;">
+                    <i data-lucide="wrench" style="color: var(--secondary);"></i>
+                    <span>SERVICE<span style="color: var(--secondary);">FINDER</span></span>
+                </a>
+                <p style="opacity: 0.7; max-width: 300px;">Connecting you with the best local talent for all your home repair and maintenance needs.</p>
+            </div>
+            <div>
+                <h4 style="color: var(--secondary); margin-bottom: 20px;">Quick Links</h4>
+                <ul class="flex flex-direction-column gap-1" style="flex-direction: column;">
+                    <li><a href="index.html" style="opacity: 0.7; hover: opacity 1;">Home</a></li>
+                    <li><a href="services.html" style="opacity: 0.7;">Services</a></li>
+                    <li><a href="workers.html" style="opacity: 0.7;">Find Workers</a></li>
+                    <li><a href="contact.html" style="opacity: 0.7;">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="color: var(--secondary); margin-bottom: 20px;">Contact Info</h4>
+                <ul class="flex flex-direction-column gap-1" style="flex-direction: column;">
+                    <li class="flex items-center gap-1" style="opacity: 0.7;"><i data-lucide="phone" style="width: 18px;"></i> +1 (555) 123-4567</li>
+                    <li class="flex items-center gap-1" style="opacity: 0.7;"><i data-lucide="mail" style="width: 18px;"></i> help@servicefinder.com</li>
+                    <li class="flex items-center gap-1" style="opacity: 0.7;"><i data-lucide="map-pin" style="width: 18px;"></i> 123 Repair St, Fixville, CA</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container" style="margin-top: 60px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); text-align: center; opacity: 0.5; font-size: 0.9rem;">
+            &copy; 2026 Local Service Finder. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
